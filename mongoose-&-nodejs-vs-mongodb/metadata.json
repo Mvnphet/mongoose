@@ -1,0 +1,5 @@
+{
+  "name": "Mongoose & NodeJS VS MongoDB",
+  "description": "An interactive tutorial simulating a NodeJS & MongoDB backend environment to teach Mongoose CRUD operations, schema design, and query chaining, enhanced with Gemini AI explanations.",
+  "requestFramePermissions": []
+}
